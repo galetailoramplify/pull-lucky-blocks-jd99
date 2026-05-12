@@ -1,4 +1,4 @@
-#  
+#  pull lucky blocks Scripts elite is the best pull lucky blocks Script, featuring instant win and anti-ban. Safe and powerful for all your needs.
 
 
 
